@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comm-Link — Chatea con tu personaje favorito</title>
+  <meta name="description" content="Sintoniza una frecuencia y conversa con personajes ficticios usando IA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a href="/home" class="brand" data-link>
+      <span class="brand-mark">◈</span>
+      <span class="brand-text">COMM-LINK</span>
+    </a>
+
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="/home" data-link data-route="home">Home</a>
+      <a href="/chat" data-link data-route="chat">Chat</a>
+      <a href="/about" data-link data-route="about">About</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <div class="signal" title="Intensidad de señal">
+        <span class="bar b1"></span>
+        <span class="bar b2"></span>
+        <span class="bar b3"></span>
+        <span class="bar b4"></span>
+      </div>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Cambiar tema claro/oscuro">
+        <span id="theme-icon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" class="app-root">
+    <!-- Las vistas (home / chat / about) se renderizan aquí dinámicamente -->
+  </main>
+
+  <nav class="mobile-nav" aria-label="Navegación móvil">
+    <a href="/home" data-link data-route="home">🏠<br />Home</a>
+    <a href="/chat" data-link data-route="chat">💬<br />Chat</a>
+    <a href="/about" data-link data-route="about">ℹ️<br />About</a>
+  </nav>
+
+  <footer class="footer">
+    <p>ComicSansCon — POC de chat con IA · Frecuencias narrativas desde 2024</p>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
